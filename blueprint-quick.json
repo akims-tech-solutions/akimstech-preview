@@ -34,7 +34,7 @@
    "step": "unzip",
    "zipFile": {
     "resource": "url",
-    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@b3e65f1c98bfb243856af050085cbc345beb51cb/preview.zip"
+    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@main/preview.zip"
    },
    "extractToPath": "/wordpress/akims-preview"
   },
