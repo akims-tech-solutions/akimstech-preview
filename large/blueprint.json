@@ -34,7 +34,7 @@
    "step": "unzip",
    "zipFile": {
     "resource": "url",
-    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@8d176d93a321aaace54773dbb482f7c6795b5dd1/large/preview.zip"
+    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@main/large/preview.zip"
    },
    "extractToPath": "/wordpress/akims-preview"
   },
@@ -42,7 +42,7 @@
    "step": "unzip",
    "zipFile": {
     "resource": "url",
-    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@8d176d93a321aaace54773dbb482f7c6795b5dd1/large/preview-2.zip"
+    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@main/large/preview-2.zip"
    },
    "extractToPath": "/wordpress/akims-preview"
   },
@@ -50,7 +50,7 @@
    "step": "unzip",
    "zipFile": {
     "resource": "url",
-    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@8d176d93a321aaace54773dbb482f7c6795b5dd1/large/preview-3.zip"
+    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@main/large/preview-3.zip"
    },
    "extractToPath": "/wordpress/akims-preview"
   },
@@ -58,7 +58,7 @@
    "step": "unzip",
    "zipFile": {
     "resource": "url",
-    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@8d176d93a321aaace54773dbb482f7c6795b5dd1/large/preview-4.zip"
+    "url": "https://cdn.jsdelivr.net/gh/akims-tech-solutions/akimstech-preview@main/large/preview-4.zip"
    },
    "extractToPath": "/wordpress/akims-preview"
   },
